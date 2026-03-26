@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Immich Filename & Size Overlay",
+  "version": "1.3",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["*://*/photos*", "*://*/albums*", "*://*/library*"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ],
+  "host_permissions": ["*://*/api/assets/*"]
+}

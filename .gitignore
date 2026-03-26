@@ -1,0 +1,27 @@
+# --- Browser Extension Specific ---
+# Ignore the final zipped bundle for Chrome/Firefox stores
+*.zip
+*.crx
+*.xpi
+
+# --- OS / IDE Specific ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Development / Node (if you use it later) ---
+node_modules/
+dist/
+build/
+
+# --- Backup / Logs ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Environment Secrets ---
+# If you ever move your Immich URL or API keys to a separate file
+.env
+config.local.json

@@ -1,0 +1,22 @@
+.immich-plus-wrapper {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 20;
+}
+
+.immich-badge {
+    position: absolute !important;
+    background: rgba(0, 0, 0, 0.75) !important;
+    color: white !important;
+    backdrop-filter: blur(4px);
+    font-family: sans-serif !important;
+    font-size: 10px !important;
+    padding: 2px 5px !important;
+    border-radius: 4px !important;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.immich-size { bottom: 8px !important; left: 8px !important; }
+.immich-name { bottom: 8px !important; right: 8px !important; max-width: 45%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.immich-raw  { top: 8px !important; right: 8px !important; background: #eab308 !important; color: black !important; font-weight: bold !important; border: none !important; }
