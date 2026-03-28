@@ -17,9 +17,7 @@ A lightweight browser extension for **Immich** that adds critical file informati
 4. Click **Load unpacked** and select the folder containing these files.
 
 ### Mobile (Kiwi, Lemur, or Cromite)
-1. Zip the extension files.
-2. Open your extension-supported browser and go to the Extensions menu.
-3. Enable **Developer mode** and use the **(Load)** or **+ (from .zip)** option to import the file.
+Use TamperMonkey Script (https://github.com/something-jujubee/immich-information-overlay-userscript)
 
 ## Technical Details
 - **Permissions**: Requires host permissions for your Immich instance to fetch asset metadata via the `/api/assets/` endpoint.
